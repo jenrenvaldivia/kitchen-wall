@@ -1,0 +1,14 @@
+{
+  "generated": "2026-12-05T20:19:25.493Z",
+  "generatedEpoch": 1796501965,
+  "utcOffsetMinutes": -420,
+  "pages": [
+    "home",
+    "meals"
+  ],
+  "quietHours": {
+    "from": "21:30",
+    "to": "05:30"
+  },
+  "mealsPageReturnsAfterMinutes": 60
+}
